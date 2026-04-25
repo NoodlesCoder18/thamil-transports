@@ -1,0 +1,9 @@
+{
+  "short_name": "Thamil Transport",
+  "name": "Thamil Transport",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff"
+}
